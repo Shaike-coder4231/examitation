@@ -1,0 +1,32 @@
+[2026-12-24 23:19:41] DB Connection Error: SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение
+#0 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Database.php(24): log
+#1 C:\Users\Илья\Desktop\Новая папка (5)\app\models\Scooter.php(8): getInstance
+#2 C:\Users\Илья\Desktop\Новая папка (5)\app\controllers\ScooterController.php(8): __construct
+#3 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Router.php(33): __construct
+#4 C:\Users\Илья\Desktop\Новая папка (5)\public\index.php(50): dispatch
+
+--------------------------------------------------------------------------------
+[2026-12-25 00:54:20] DB Connection Error: SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение
+#0 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Database.php(24): log
+#1 C:\Users\Илья\Desktop\Новая папка (5)\app\models\Scooter.php(8): getInstance
+#2 C:\Users\Илья\Desktop\Новая папка (5)\app\controllers\ScooterController.php(8): __construct
+#3 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Router.php(33): __construct
+#4 C:\Users\Илья\Desktop\Новая папка (5)\public\index.php(50): dispatch
+
+--------------------------------------------------------------------------------
+[2026-12-25 00:57:28] DB Connection Error: SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение
+#0 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Database.php(24): log
+#1 C:\Users\Илья\Desktop\Новая папка (5)\app\models\Scooter.php(8): getInstance
+#2 C:\Users\Илья\Desktop\Новая папка (5)\app\controllers\ScooterController.php(8): __construct
+#3 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Router.php(33): __construct
+#4 C:\Users\Илья\Desktop\Новая папка (5)\public\index.php(50): dispatch
+
+--------------------------------------------------------------------------------
+[2026-12-25 00:57:37] DB Connection Error: SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение
+#0 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Database.php(24): log
+#1 C:\Users\Илья\Desktop\Новая папка (5)\app\models\Scooter.php(8): getInstance
+#2 C:\Users\Илья\Desktop\Новая папка (5)\app\controllers\ScooterController.php(8): __construct
+#3 C:\Users\Илья\Desktop\Новая папка (5)\app\core\Router.php(33): __construct
+#4 C:\Users\Илья\Desktop\Новая папка (5)\public\index.php(50): dispatch
+
+--------------------------------------------------------------------------------

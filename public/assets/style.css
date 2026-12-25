@@ -1,0 +1,28 @@
+﻿* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; background: #f4f6f8; color: #222; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: #1f2937; }
+.topbar nav a { color: #e5e7eb; text-decoration: none; margin-left: 16px; font-size: 14px; }
+.topbar nav a:hover { color: #fff; }
+.logo { font-weight: 700; color: #fff; }
+.container { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+h1 { font-size: 24px; }
+table { width: 100%; border-collapse: collapse; background: #fff; margin-top: 16px; }
+th, td { padding: 10px 12px; border-bottom: 1px solid #e5e7eb; text-align: left; font-size: 14px; }
+th { background: #eef2f7; }
+.card, .filter { background: #fff; padding: 16px; border-radius: 8px; margin-top: 16px; max-width: 420px; }
+.filter { max-width: none; display: flex; gap: 12px; align-items: flex-end; }
+label { display: block; margin-bottom: 12px; font-size: 14px; }
+input, select { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.filter select { width: auto; }
+.btn { display: inline-block; padding: 8px 14px; background: #2563eb; color: #fff; border: 0; border-radius: 6px; cursor: pointer; text-decoration: none; font-size: 14px; }
+.btn:hover { background: #1d4ed8; }
+.btn-secondary { background: #64748b; }
+.btn-small { padding: 4px 8px; font-size: 12px; }
+.btn-fav { background: #d97706; }
+.badge { padding: 3px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+.badge-available { background: #16a34a; }
+.badge-busy { background: #dc2626; }
+.badge-maintenance { background: #6b7280; }
+.muted { color: #6b7280; }
+.footer { text-align: center; color: #9ca3af; padding: 24px; font-size: 12px; }
+.actions a { margin-right: 6px; }
